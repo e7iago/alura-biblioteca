@@ -1,0 +1,25 @@
+{
+  "name": "biblioteca",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/e7iago/alura-biblioteca#readme",
+  "bugs": {
+    "url": "https://github.com/e7iago/alura-biblioteca/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/e7iago/alura-biblioteca.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "teste1": "node src/cli.js -t C:/Users/e7iag/Documents/Git/alura-biblioteca/arquivos/texto-aprendizado.txt",
+    "teste2": "node src/cli.js -t arquivos/texto-web.txt"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3"
+  }
+}
